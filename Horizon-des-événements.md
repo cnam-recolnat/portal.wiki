@@ -6,4 +6,4 @@
 
 [Clustering made easy with docker, etcd, confd, and haproxy](http://ox86.tumblr.com/post/90554410668/easy-scaling-with-docker-haproxy-and-confd)
 
-[idée pour du beta-testing ludique et gratuit](http://fr.wikipedia.org/wiki/Cluedo)
+[Idée pour du beta-testing ludique et gratuit](http://fr.wikipedia.org/wiki/Cluedo)
