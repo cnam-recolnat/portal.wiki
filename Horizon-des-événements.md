@@ -3,3 +3,5 @@
 [La prochaine plateforme collaborative](https://www.google.com/intl/fr/edu/classroom/)
 
 [Portage Linux à prévoir ?](http://fr.wikipedia.org/wiki/NEPOMUK)
+
+[etcd confd haproxy](http://ox86.tumblr.com/post/90554410668/easy-scaling-with-docker-haproxy-and-confd)
