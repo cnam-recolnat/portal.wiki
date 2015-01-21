@@ -1,6 +1,6 @@
-[Noms de domaines](https://domains.google.com)
+[Google Domains](https://domains.google.com)
 
-[La prochaine plateforme collaborative](https://www.google.com/intl/fr/edu/classroom/)
+[Google Classroom : la prochaine plateforme collaborative ! ;)](https://www.google.com/intl/fr/edu/classroom/)
 
 [Google Art Project](https://www.google.com/culturalinstitute/project/art-project?hl=fr)
 
