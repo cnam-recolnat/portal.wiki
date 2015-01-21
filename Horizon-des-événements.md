@@ -7,3 +7,7 @@
 [Clustering made easy with docker, etcd, confd, and haproxy](http://ox86.tumblr.com/post/90554410668/easy-scaling-with-docker-haproxy-and-confd)
 
 [Idée pour du beta-testing ludique et gratuit](http://fr.wikipedia.org/wiki/Cluedo)
+
+[Google Art Project](https://www.google.com/culturalinstitute/project/art-project?hl=fr)
+
+[Google Museum API](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
